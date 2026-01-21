@@ -1,0 +1,6 @@
+﻿  INTAGRAM.cpp
+C:\Users\Muhammad Afzal\source\repos\mini instagram Final project\mini instagram Final project\User.h(165,43): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'INTAGRAM.cpp')
+  
+C:\Users\Muhammad Afzal\source\repos\mini instagram Final project\mini instagram Final project\zorong.h(26,1): warning C4172: returning address of local variable or temporary : null
+  mini instagram Final project.vcxproj -> C:\Users\Muhammad Afzal\source\repos\mini instagram Final project\x64\Debug\mini instagram Final project.exe
